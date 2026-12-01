@@ -60,7 +60,7 @@ ConnectMeet is a modern, production-oriented video conferencing web application 
 ```text
 ConnectMeet/
 ├── README.md
-├── client/                     # Vite + React Frontend
+├── frontend/                     # Vite + React Frontend
 │   ├── .env.example            # Frontend environment variable template
 │   └── src/
 │       ├── components/         # VideoGrid, VideoTile, ChatPanel, ControlsBar, ErrorBoundary, etc.
@@ -68,7 +68,7 @@ ConnectMeet/
 │       ├── hooks/              # useWebRTC, useChat
 │       ├── pages/              # Landing, Login, Register, Dashboard, MeetingRoom, Schedule, History, Profile
 │       └── services/           # api, authService, meetingService, messageService, webrtcConfig
-└── server/                     # Express & Socket.io Backend
+└── backend/                     # Express & Socket.io Backend
     ├── .env.example            # Backend environment template
     └── src/
         ├── config/             # Database (Mongoose) & Socket.io setup
@@ -107,18 +107,6 @@ npm run dev
 The client starts on `http://localhost:5173`.
 
 ---
-
-## Environment Variables Reference
-
-### Backend (`server/.env`)
-```ini
-PORT=5000
-NODE_ENV=production
-CLIENT_URL=http://localhost:5173
-MONGODB_URI=mongodb://localhost:27017/connectmeet
-JWT_SECRET=your_super_strong_jwt_secret_key_minimum_32_characters
-JWT_EXPIRE=7d
-```
 
 ### Frontend (`client/.env`)
 ```ini
